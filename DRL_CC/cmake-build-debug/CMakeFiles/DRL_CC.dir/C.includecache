@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/lhz/go/DRL_CC/main.c
+stdio.h
+-
+stdlib.h
+-
+sys/socket.h
+-
+string.h
+-
+linux/netlink.h
+-
+sys/shm.h
+-
+stdint.h
+-
+unistd.h
+-
+errno.h
+-
+
